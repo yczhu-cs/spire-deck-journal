@@ -1,0 +1,548 @@
+{
+ "FlameBarrier": {
+  "name": "火焰屏障",
+  "en": "FlameBarrier",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Flame_Barrier",
+  "plusNumbers": [
+   "16"
+  ]
+ },
+ "Bloodletting": {
+  "name": "放血",
+  "en": "Bloodletting",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Bloodletting",
+  "plusNumbers": null
+ },
+ "Armaments": {
+  "name": "武装",
+  "en": "Armaments",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Armaments",
+  "plusNumbers": [
+   "5"
+  ]
+ },
+ "SpotWeakness": {
+  "name": "观察弱点",
+  "en": "SpotWeakness",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Spot_Weakness",
+  "plusNumbers": [
+   "4"
+  ]
+ },
+ "Inflame": {
+  "name": "燃烧",
+  "en": "Inflame",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Inflame",
+  "plusNumbers": [
+   "3"
+  ]
+ },
+ "Corruption": {
+  "name": "腐化",
+  "en": "Corruption",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Corruption",
+  "plusNumbers": [
+   "0"
+  ]
+ },
+ "Dropkick": {
+  "name": "飞身踢",
+  "en": "Dropkick",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Dropkick",
+  "plusNumbers": [
+   "8"
+  ]
+ },
+ "Barricade": {
+  "name": "壁垒",
+  "en": "Barricade",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Barricade",
+  "plusNumbers": null
+ },
+ "Impervious": {
+  "name": "岿然不动",
+  "en": "Impervious",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Impervious",
+  "plusNumbers": [
+   "40"
+  ]
+ },
+ "Prepared": {
+  "name": "早有准备",
+  "en": "Prepared",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Prepared",
+  "plusNumbers": [
+   "2",
+   "2"
+  ]
+ },
+ "Hemokinesis": {
+  "name": "御血术",
+  "en": "Hemokinesis",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Hemokinesis",
+  "plusNumbers": [
+   "2"
+  ]
+ },
+ "Flex": {
+  "name": "活动肌肉",
+  "en": "Flex",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Flex",
+  "plusNumbers": [
+   "4"
+  ]
+ },
+ "Rupture": {
+  "name": "撕裂",
+  "en": "Rupture",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Rupture",
+  "plusNumbers": [
+   "2"
+  ]
+ },
+ "WellLaidPlans": {
+  "name": "计划妥当",
+  "en": "WellLaidPlans",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Well_Laid_Plans",
+  "plusNumbers": [
+   "2"
+  ]
+ },
+ "Deflect": {
+  "name": "偏折",
+  "en": "Deflect",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Deflect",
+  "plusNumbers": [
+   "7"
+  ]
+ },
+ "Blur": {
+  "name": "残影",
+  "en": "Blur",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Blur",
+  "plusNumbers": [
+   "8"
+  ]
+ },
+ "Catalyst": {
+  "name": "催化剂",
+  "en": "Catalyst",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Catalyst",
+  "plusNumbers": null
+ },
+ "BouncingFlask": {
+  "name": "弹跳药瓶",
+  "en": "BouncingFlask",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Bouncing_Flask",
+  "plusNumbers": [
+   "3",
+   "4"
+  ]
+ },
+ "NoxiousFumes": {
+  "name": "毒雾",
+  "en": "NoxiousFumes",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Noxious_Fumes",
+  "plusNumbers": [
+   "3"
+  ]
+ },
+ "DeadlyPoison": {
+  "name": "致命毒药",
+  "en": "DeadlyPoison",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Deadly_Poison",
+  "plusNumbers": [
+   "7"
+  ]
+ },
+ "Acrobatics": {
+  "name": "杂技",
+  "en": "Acrobatics",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Acrobatics",
+  "plusNumbers": [
+   "4",
+   "1"
+  ]
+ },
+ "Footwork": {
+  "name": "灵动步法",
+  "en": "Footwork",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Footwork",
+  "plusNumbers": [
+   "3"
+  ]
+ },
+ "Tactician": {
+  "name": "战术大师",
+  "en": "Tactician",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Tactician",
+  "plusNumbers": null
+ },
+ "Reflex": {
+  "name": "本能反应",
+  "en": "Reflex",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Reflex",
+  "plusNumbers": [
+   "3"
+  ]
+ },
+ "Afterimage": {
+  "name": "余像",
+  "en": "AfterImage",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/After_Image",
+  "plusNumbers": [
+   "1"
+  ]
+ },
+ "GoForTheEyes": {
+  "name": "眼部攻击",
+  "en": "GofortheEyes",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Go_for_the_Eyes",
+  "plusNumbers": [
+   "4",
+   "2"
+  ]
+ },
+ "Burst": {
+  "name": "爆发",
+  "en": "Burst",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Burst",
+  "plusNumbers": [
+   "2"
+  ]
+ },
+ "BiasedCognition": {
+  "name": "偏差认知",
+  "en": "BiasedCognition",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Biased_Cognition",
+  "plusNumbers": [
+   "5",
+   "1"
+  ]
+ },
+ "BootSequence": {
+  "name": "启动流程",
+  "en": "Boot Sequence",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/BootSequence",
+  "plusNumbers": [
+   "13"
+  ]
+ },
+ "Glacier": {
+  "name": "冰川",
+  "en": "Glacier",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Glacier",
+  "plusNumbers": [
+   "10",
+   "2"
+  ]
+ },
+ "Dualcast": {
+  "name": "双重释放",
+  "en": "Dualcast",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Dualcast",
+  "plusNumbers": [
+   "2"
+  ]
+ },
+ "EchoForm": {
+  "name": "回响形态",
+  "en": "EchoForm",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Echo_Form",
+  "plusNumbers": null
+ },
+ "Darkness": {
+  "name": "漆黑",
+  "en": "Darkness",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Darkness",
+  "plusNumbers": [
+   "1"
+  ]
+ },
+ "Skim": {
+  "name": "快速检索",
+  "en": "Skim",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Skim",
+  "plusNumbers": [
+   "4"
+  ]
+ },
+ "EmptyFist": {
+  "name": "化拳为空",
+  "en": "EmptyFist",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Empty_Fist",
+  "plusNumbers": [
+   "14"
+  ]
+ },
+ "Devotion": {
+  "name": "虔信",
+  "en": "Devotion",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Devotion",
+  "plusNumbers": [
+   "3"
+  ]
+ },
+ "InnerPeace": {
+  "name": "内心宁静",
+  "en": "InnerPeace",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Inner_Peace",
+  "plusNumbers": [
+   "4"
+  ]
+ },
+ "Prostrate": {
+  "name": "五体投地",
+  "en": "Prostrate",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Prostrate",
+  "plusNumbers": [
+   "3",
+   "4"
+  ]
+ },
+ "FlurryOfBlows": {
+  "name": "疾风连击",
+  "en": "FlurryofBlows",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Flurry_of_Blows",
+  "plusNumbers": [
+   "6"
+  ]
+ },
+ "BurningPact": {
+  "name": "燃烧契约",
+  "en": "Burning Pact",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Burning_Pact",
+  "plusNumbers": [
+   "1"
+  ],
+  "cost": "1",
+  "rarity": "罕见",
+  "up": "1"
+ },
+ "TwinStrike": {
+  "name": "双重打击",
+  "en": "Twin Strike",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Twin_Strike",
+  "plusNumbers": [
+   "7"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "DemonForm": {
+  "name": "恶魔形态",
+  "en": "Demon Form",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Demon_Form",
+  "plusNumbers": [
+   "3"
+  ],
+  "cost": "3",
+  "rarity": "稀有",
+  "up": "3"
+ },
+ "SwordBoomerang": {
+  "name": "飞剑回旋镖",
+  "en": "Sword Boomerang",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Sword_Boomerang",
+  "plusNumbers": [
+   "3",
+   "4"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "LimitBreak": {
+  "name": "突破极限",
+  "en": "Limit Break",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Limit_Break",
+  "plusNumbers": null,
+  "cost": "1",
+  "rarity": "稀有",
+  "up": "1"
+ },
+ "ShrugItOff": {
+  "name": "耸肩无视",
+  "en": "Shrug It Off",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Shrug_It_Off",
+  "plusNumbers": [
+   "11"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "TrueGrit": {
+  "name": "坚毅",
+  "en": "True Grit",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/True_Grit",
+  "plusNumbers": [
+   "9"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "FiendFire": {
+  "name": "恶魔之焰",
+  "en": "Fiend Fire ...",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Fiend_Fire",
+  "plusNumbers": null,
+  "cost": "2",
+  "rarity": "稀有",
+  "up": "2"
+ },
+ "FeelNoPain": {
+  "name": "无惧疼痛",
+  "en": "Feel No Pain",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Feel_No_Pain",
+  "plusNumbers": [
+   "4"
+  ],
+  "cost": "1",
+  "rarity": "罕见",
+  "up": "1"
+ },
+ "DarkEmbrace": {
+  "name": "黑暗之拥",
+  "en": "Dark Embrace",
+  "type": "能力",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Dark_Embrace",
+  "plusNumbers": [
+   "1"
+  ],
+  "cost": "2",
+  "rarity": "罕见",
+  "up": "1"
+ },
+ "BodySlam": {
+  "name": "全身撞击",
+  "en": "Body Slam",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Body_Slam",
+  "plusNumbers": null,
+  "cost": "1",
+  "rarity": "普通",
+  "up": "0"
+ },
+ "CalculatedGamble": {
+  "name": "计算下注",
+  "en": "Calculated Gamble",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Calculated_Gamble",
+  "plusNumbers": null,
+  "cost": "0",
+  "rarity": "罕见",
+  "up": "0"
+ },
+ "DaggerThrow": {
+  "name": "投掷匕首",
+  "en": "Dagger Throw",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Dagger_Throw",
+  "plusNumbers": [
+   "12"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "ColdSnap": {
+  "name": "寒流",
+  "en": "Cold Snap",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Cold_Snap",
+  "plusNumbers": [
+   "9",
+   "1"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "BeamCell": {
+  "name": "光束射线",
+  "en": "Beam Cell",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Beam_Cell",
+  "plusNumbers": [
+   "4",
+   "2"
+  ],
+  "cost": "0",
+  "rarity": "普通",
+  "up": "0"
+ },
+ "CutThroughFate": {
+  "name": "斩破命运",
+  "en": "Cut Through Fate",
+  "type": "攻击",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Cut_Through_Fate",
+  "plusNumbers": null,
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ },
+ "ThirdEye": {
+  "name": "天眼",
+  "en": "Third Eye",
+  "type": "技能",
+  "url": "https://sts.huijiwiki.com/wiki/Data%3A%E5%8D%A1%E7%89%8C/Third_Eye",
+  "plusNumbers": [
+   "9",
+   "5"
+  ],
+  "cost": "1",
+  "rarity": "普通",
+  "up": "1"
+ }
+}

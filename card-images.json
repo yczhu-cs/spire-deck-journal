@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "schema": "spire-card-images/v1",
+    "description": "独立卡图映射表：按游戏版本（1 / 0.107.1）维护具备明确使用与外链许可的 HTTPS 卡图资源。支持使用卡牌 ID（如 Inflame）或 职业/卡牌ID（如 铁甲战士/Strike）作为键。",
+    "licenseNote": "《杀戮尖塔》1 与 2 原版卡图版权归 Mega Crit, LLC 所有，官方并未提供可自由再分发的开源卡图包；Wiki 文本采用 CC BY-SA 4.0 但不涵盖游戏原图再分发，且 wiki.gg 限制外链。仅在确认具体图片来源与外链许可后填入此表。",
+    "priority": [
+      "1. 本地导入卡图（IndexedDB，按版本/职业/卡牌ID自动匹配）",
+      "2. 运行时导入或单卡配置的外链映射（localStorage）",
+      "3. 本文件 card-images.json 中的静态外链映射",
+      "4. 内置占位图（图标 + 稀有度/类型标识）"
+    ],
+    "entrySchema": {
+      "url": "https://example.com/cards/Inflame.webp",
+      "permission": "明确许可说明（非空才会启用），例如：CC-BY-4.0 / 自绘原创 / 个人合法外链授权",
+      "source": "可选：来源网站或仓库",
+      "license": "可选：许可证标识"
+    }
+  },
+  "1": {},
+  "0.107.1": {}
+}

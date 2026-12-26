@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^4.5.14"
+  },
+  "devDependencies": {
+    "playwright": "^1.42.1",
+    "prettier": "^3.3.3"
+  },
+  "scripts": {
+    "dev": "vite --port 5177 --strictPort",
+    "build": "vite build --base=./",
+    "test": "node test.cjs",
+    "check": "tsc --noEmit --target es2022 --module esnext --moduleResolution bundler --resolveJsonModule --jsx react-jsx --noUnusedLocals main.tsx",
+    "ipad": "npm run build && node lan.cjs"
+  }
+}
